@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ed0f375bd6bde64697d6fb5869ca555, type: 3}
+  m_Name: EquipmentVisualCatalog
+  m_EditorClassIdentifier: GridTwin.Runtime::GridTwin.Runtime.Config.EquipmentVisualCatalog
+  steel: {fileID: 2100000, guid: 0f654515c034e3a40acd78cb27dfcb4b, type: 2}
+  insulator: {fileID: 2100000, guid: f630f39113ce7c247bca87ea3e65a7d6, type: 2}
+  concrete: {fileID: 2100000, guid: f99beb5e76013e7489281b4d2f1e19e1, type: 2}
+  transformerTank: {fileID: 2100000, guid: f7761c12451b9f346ab387b5961092f0, type: 2}
+  cabinet: {fileID: 2100000, guid: 440b66fb5fff72c4a81eb71bcc6d5745, type: 2}
+  gravel: {fileID: 2100000, guid: 7edf92b697db53b49955ea3cc10e10db, type: 2}
+  fence: {fileID: 2100000, guid: 375d6e8918bca3942b11b8045865edd6, type: 2}
+  building: {fileID: 2100000, guid: 32df7fc11e797c24696f3a5ec44d02a0, type: 2}
+  conductor: {fileID: 2100000, guid: 6a43cb095574b2948b03efc0b5b39993, type: 2}
+  indicator: {fileID: 2100000, guid: 2d31770aab7e7b44e9bf6ec3f9074cea, type: 2}
+  liveHighVoltage: {r: 1, g: 0.38, b: 0.12, a: 1}
+  liveMediumVoltage: {r: 0.16, g: 0.62, b: 1, a: 1}
+  dead: {r: 0.42, g: 0.44, b: 0.47, a: 1}
+  earthed: {r: 0.32, g: 0.85, b: 0.25, a: 1}
+  indicatorClosed: {r: 0.95, g: 0.12, b: 0.1, a: 1}
+  indicatorOpen: {r: 0.1, g: 0.85, b: 0.25, a: 1}
+  selection: {r: 1, g: 0.92, b: 0.35, a: 1}
+  warning: {r: 1, g: 0.7, b: 0.05, a: 1}
+  critical: {r: 1, g: 0.05, b: 0.05, a: 1}
+  highVoltageLimitKv: 60
+  highVoltageConductorHeight: 6.5
+  mediumVoltageConductorHeight: 4
+  conductorWidth: 0.09
+  sagPerTenMeters: 0.12
+  switchAnimationSpeed: 120
+  alarmPulseFrequency: 1.6

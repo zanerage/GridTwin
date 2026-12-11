@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 312cdd0b20d68f446a099320049a6bbc, type: 3}
+  m_Name: GridTwinSettings
+  m_EditorClassIdentifier: GridTwin.Runtime::GridTwin.Runtime.Config.GridTwinSettings
+  substationFile: demo_110_20kv.json
+  telemetryIntervalSeconds: 0.5
+  seed: 1337
+  ambientTemperatureCelsius: 20
+  baseLoadFactor: 0.6
+  dailyLoadSwing: 0.25
+  dayLengthSeconds: 600
+  thermalTimeConstantSeconds: 40
+  oilRiseAtRatedLoadCelsius: 45
+  coolingFailureExtraRiseCelsius: 100
+  feederTripLoadingPercent: 140
+  transformerTripTemperatureCelsius: 110
+  tripDelayFrames: 3
+  transformerTemperatureWarning: 85
+  transformerTemperatureCritical: 100
+  loadingWarningPercent: 100
+  loadingCriticalPercent: 120
+  alarmHysteresis: 3
+  xrSimulatorArgument: -xrsim
+  forceXrSimulator: 0

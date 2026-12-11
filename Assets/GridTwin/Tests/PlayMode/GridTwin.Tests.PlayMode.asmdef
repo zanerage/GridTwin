@@ -1,0 +1,24 @@
+{
+    "name": "GridTwin.Tests.PlayMode",
+    "rootNamespace": "GridTwin.Tests.PlayMode",
+    "references": [
+        "GridTwin.Domain",
+        "GridTwin.Runtime",
+        "Unity.XR.Interaction.Toolkit",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
